@@ -30,7 +30,7 @@ jobs:
     steps:
       # Git Checkout
       - name: Harden the runner (Audit all outbound calls)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit
 
@@ -55,7 +55,7 @@ jobs:
             mega-linter.log
           overwrite: true
 
-      - uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7.0.0
+      - uses: crazy-max/ghaction-import-gpg@a5df6135843fedd691afbe38f541d68ee155b7fb # v7.1.0
         if: failure() && steps.ml.outputs.has_updated_sources == 1
         id: import_gpg
         with:
