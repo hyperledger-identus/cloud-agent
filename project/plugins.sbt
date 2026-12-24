@@ -11,7 +11,7 @@ addSbtPlugin("com.github.sbt" % "sbt-license-report" % "1.10.0")
 // (protoc-gen, protoc-cache-coursier) which pull protoc-bridge_2.13 and conflict with sbt-protoc's
 // protoc-bridge_3. See https://github.com/scalapb/ScalaPB/releases/tag/v1.0.0-alpha.5
 // ("Fix compilerplugin artifact for sbt 2")
-libraryDependencies ++= Seq("com.thesamet.scalapb" %% "compilerplugin" % "1.0.0-alpha.6")
+libraryDependencies ++= Seq("com.thesamet.scalapb" %% "compilerplugin" % "1.0.0-alpha.8")
 
 // NOTE: `sbt-coveralls` (org.scoverage) was removed: it has no published artifact for sbt 2.x
 // (`_sbt2_3`) and the project is unmaintained. Coverage is now uploaded via the
