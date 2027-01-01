@@ -1,11 +1,11 @@
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
-cryptography==50.0.2
-idna==3.20
+cryptography==51.0.1
+idna==3.22
 pycparser==3.12
 PyJWT==2.15.1
 requests==2.34.2
 setuptools==84.2.1
-urllib3==2.8.0
+urllib3==2.8.1
 wheel==0.48.0
